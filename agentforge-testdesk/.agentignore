@@ -1,0 +1,6 @@
+docs/BUG_SEEDS_INTERNAL.md
+node_modules/
+dist/
+coverage/
+.env
+package-lock.json

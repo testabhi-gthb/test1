@@ -1,0 +1,31 @@
+{
+  "name": "agentforge-testdesk",
+  "version": "1.0.0",
+  "description": "TestDesk — a compact support ticket dashboard for AgentForge workflow testing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:api": "node backend/server.js",
+    "dev:web": "vite frontend",
+    "test": "vitest run",
+    "test:api": "vitest run tests/api",
+    "test:frontend": "vitest run tests/frontend"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.1.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "jsdom": "^25.0.1",
+    "supertest": "^7.0.0",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}
